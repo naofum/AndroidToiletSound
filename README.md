@@ -30,7 +30,7 @@
 
 その他:
 
-- `applicationId` は旧アプリの `com.googlecode.my_cordova_examples.mytoiletsound` を維持しています（既存インストールからのアップデートを想定）。`versionCode` は前回リリースの 5 を飛ばして今回 6、`versionName` は 2.0.0 です。別の ID で配布したい場合は `app/build.gradle.kts` の `applicationId` を変更してください。
+- `applicationId` は旧アプリの `com.googlecode.my_cordova_examples.mytoiletsound` を維持しています（既存インストールからのアップデートを想定）。`versionCode` は前回リリースを飛ばして今回 7、`versionName` は 2.0.0 です。別の ID で配布したい場合は `app/build.gradle.kts` の `applicationId` を変更してください。
 - ソースコードのパッケージ（namespace）は `com.naofum.toiletsound` です。
 - `res/raw/river.mp3` は旧アプリの `assets/www/river-4.mp3` をそのまま同梱しています（ID3 タグのクレジット: SoundJay.com Sound Effects）。
 
