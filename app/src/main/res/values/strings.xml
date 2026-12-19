@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">My Toilet Sound</string>
+    <string name="screen_title">Toilet Sound</string>
+
+    <!-- Main screen -->
+    <string name="main_instruction">Press Play to hear 30 seconds of river sound.</string>
+    <string name="action_play">Play</string>
+    <string name="action_stop">Stop</string>
+    <string name="status_playing">Playing…</string>
+    <string name="status_error">Couldn\'t play the sound.</string>
+    <string name="seconds_unit">s</string>
+
+    <!-- Accessibility descriptions for the playback ring -->
+    <string name="ring_idle_description">30-second river sound</string>
+    <plurals name="ring_remaining_description">
+        <item quantity="one">%1$d second remaining</item>
+        <item quantity="other">%1$d seconds remaining</item>
+    </plurals>
+    <string name="ring_error_description">Playback error</string>
+
+    <!-- About screen -->
+    <string name="about_action">About</string>
+    <string name="about_title">About Toilet Sound</string>
+    <string name="navigate_back">Back</string>
+    <string name="about_description">Plays a relaxing river sound for 30 seconds to help mask surrounding noise.</string>
+    <string name="about_version">Version %1$s</string>
+    <string name="about_author_label">Author</string>
+    <string name="about_email">naofum@gmail.com</string>
+    <string name="about_email_action">Send an email to the author</string>
+    <string name="about_sound_label">Sound</string>
+    <string name="about_sound_credit">SoundJay.com Sound Effects</string>
+    <string name="about_view_on_play_store">View on Google Play</string>
+    <string name="about_no_email_app">No email app found</string>
+    <string name="about_no_store_app">No app found to open the store page</string>
+</resources>

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">トイレの音消し</string>
+    <string name="screen_title">トイレの音消し</string>
+
+    <!-- Main screen -->
+    <string name="main_instruction">開始ボタンを押すと30秒間音が流れます。</string>
+    <string name="action_play">開始</string>
+    <string name="action_stop">停止</string>
+    <string name="status_playing">再生中…</string>
+    <string name="status_error">音を再生できませんでした。</string>
+    <string name="seconds_unit">秒</string>
+
+    <!-- Accessibility descriptions for the playback ring -->
+    <string name="ring_idle_description">30秒間の川のせせらぎ</string>
+    <plurals name="ring_remaining_description">
+        <item quantity="other">残り%1$d秒</item>
+    </plurals>
+    <string name="ring_error_description">再生エラー</string>
+
+    <!-- About screen -->
+    <string name="about_action">このアプリについて</string>
+    <string name="about_title">トイレの音消しについて</string>
+    <string name="navigate_back">戻る</string>
+    <string name="about_description">川のせせらぎを30秒間再生して、まわりの音が気になりにくいようにするアプリです。</string>
+    <string name="about_version">バージョン %1$s</string>
+    <string name="about_author_label">作者</string>
+    <string name="about_email">naofum@gmail.com</string>
+    <string name="about_email_action">作者にメールを送る</string>
+    <string name="about_sound_label">効果音</string>
+    <string name="about_sound_credit">SoundJay.com Sound Effects</string>
+    <string name="about_view_on_play_store">Google Play で見る</string>
+    <string name="about_no_email_app">メールアプリが見つかりません</string>
+    <string name="about_no_store_app">ストアを開けるアプリが見つかりません</string>
+</resources>

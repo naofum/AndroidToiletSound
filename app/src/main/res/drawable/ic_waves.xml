@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Three stylised water waves, tinted by the caller. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="64dp"
+    android:height="64dp"
+    android:viewportWidth="64"
+    android:viewportHeight="64">
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M5,20C8.4,14 15.1,14 18.5,20C21.9,26 28.6,26 32,20C35.4,14 42.1,14 45.5,20C48.9,26 55.6,26 59,20" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M5,33C8.4,27 15.1,27 18.5,33C21.9,39 28.6,39 32,33C35.4,27 42.1,27 45.5,33C48.9,39 55.6,39 59,33" />
+    <path
+        android:fillColor="#00000000"
+        android:strokeColor="#FF000000"
+        android:strokeWidth="4.5"
+        android:strokeLineCap="round"
+        android:strokeLineJoin="round"
+        android:pathData="M5,46C8.4,40 15.1,40 18.5,46C21.9,52 28.6,52 32,46C35.4,40 42.1,40 45.5,46C48.9,52 55.6,52 59,46" />
+</vector>
