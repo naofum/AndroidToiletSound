@@ -17,7 +17,7 @@ android {
         applicationId = "com.googlecode.my_cordova_examples.mytoiletsound"
         minSdk = 26
         targetSdk = 37
-        versionCode = 6
+        versionCode = 7
         versionName = "2.0.0"
 
         testInstrumentationRunner = "androidx.test.runner.AndroidJUnitRunner"
